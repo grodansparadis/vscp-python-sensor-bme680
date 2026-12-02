@@ -8,3 +8,6 @@ pyvscp_sensors_bme680.egg-info/
 
 #Ignore vscode AI rules
 .github/instructions/codacy.instructions.md
+
+# Codacy tooling
+.codacy/
