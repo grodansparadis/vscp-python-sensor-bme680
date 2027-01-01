@@ -8,6 +8,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 ## Unreleased
 
 - Docs: link to the documentation at the top of the README
+- Replaced the external README logo with a locally included, attributed VSCP logo.
 - Updated readme (d2cbb27)
 - Added sensorindex to default topic (48145cf)
 - Updated callback API to ver 2 (46ba13a)
